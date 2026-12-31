@@ -1,0 +1,10 @@
+[
+  {"id": "PAY-1008", "fromAccountId": "ACC-1002", "payee": "Cedar Legal", "amount": {"amount": "4994.11", "currency": "USD"}, "reference": "INV-5549", "status": "PENDING", "createdAt": "2026-12-15T17:41:00Z"},
+  {"id": "PAY-1007", "fromAccountId": "ACC-1001", "payee": "Ferro Metals", "amount": {"amount": "95.00", "currency": "USD"}, "reference": "INV-6461", "status": "PENDING", "createdAt": "2026-12-14T17:43:00Z"},
+  {"id": "PAY-1006", "fromAccountId": "ACC-1002", "payee": "Quill Software", "amount": {"amount": "3738.38", "currency": "USD"}, "reference": "INV-5529", "status": "COMPLETED", "createdAt": "2026-12-13T14:51:00Z"},
+  {"id": "PAY-1005", "fromAccountId": "ACC-1002", "payee": "Lakeside Property", "amount": {"amount": "12480.00", "currency": "USD"}, "reference": "INV-3369", "status": "COMPLETED", "createdAt": "2026-12-12T21:55:00Z"},
+  {"id": "PAY-1004", "fromAccountId": "ACC-1001", "payee": "Summit Insurance", "amount": {"amount": "430.25", "currency": "USD"}, "reference": "INV-8911", "status": "COMPLETED", "createdAt": "2026-12-11T17:12:00Z"},
+  {"id": "PAY-1003", "fromAccountId": "ACC-1002", "payee": "Blue Finch Catering", "amount": {"amount": "7919.48", "currency": "USD"}, "reference": "INV-3697", "status": "REJECTED", "createdAt": "2026-12-10T14:42:00Z"},
+  {"id": "PAY-1002", "fromAccountId": "ACC-1002", "payee": "Harbor Logistics", "amount": {"amount": "88.60", "currency": "USD"}, "reference": "INV-9135", "status": "COMPLETED", "createdAt": "2026-12-09T21:28:00Z"},
+  {"id": "PAY-1001", "fromAccountId": "ACC-1001", "payee": "Northwind Paper", "amount": {"amount": "1391.35", "currency": "USD"}, "reference": "INV-6581", "status": "COMPLETED", "createdAt": "2026-12-08T18:42:00Z"}
+]

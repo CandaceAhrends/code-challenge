@@ -1,0 +1,4 @@
+[
+  {"id": "accounts", "name": "Accounts", "description": "Balances and transaction history", "route": "/accounts", "owner": "Core Banking", "enabled": true},
+  {"id": "payments", "name": "Payments", "description": "Send payments and follow their status", "route": "/payments", "owner": "Payments Team", "enabled": true}
+]

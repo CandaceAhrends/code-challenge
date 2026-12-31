@@ -1,0 +1,7 @@
+[
+  {"id": "ACC-1001", "name": "Operating Account", "type": "Checking", "balance": {"amount": "8986.41", "currency": "USD"}},
+  {"id": "ACC-1002", "name": "Payroll", "type": "Checking", "balance": {"amount": "63610.50", "currency": "USD"}},
+  {"id": "ACC-1003", "name": "Reserve Savings", "type": "Savings", "balance": {"amount": "249894.90", "currency": "USD"}},
+  {"id": "ACC-1004", "name": "EMEA Settlement", "type": "Checking", "balance": {"amount": "-8264.80", "currency": "EUR"}},
+  {"id": "ACC-1005", "name": "Petty Cash", "type": "Checking", "balance": {"amount": "398.06", "currency": "USD"}}
+]
